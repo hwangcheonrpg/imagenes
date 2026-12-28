@@ -5,7 +5,8 @@ estacion: Gyeongchun Line Sangbong Station Platform, Subwaymaster1994, dominio p
 observatorio: Telescopi Mailhat de l'Observatori Fabra 02, Jordiferrer, CC BY-SA 3.0 https://commons.wikimedia.org/wiki/File:Telescopi_Mailhat_de_l%27Observatori_Fabra_02.JPG
 pesca: Jagalchi Market Busan Cooperative Fish Market 2019, Mosbatho, CC BY 4.0 https://commons.wikimedia.org/wiki/File:Jagalchi_Market_Busan_Cooperative_Fish_Market,_2019.jpg
 faro: DeungDae(Lighthouse) Island Oryukdo, Wonho E, CC BY-SA 3.0 https://commons.wikimedia.org/wiki/File:DeungDae(Lighthouse)_Island,_Oryukdo_-_panoramio.jpg
-calabozo: Inside View of The Old Seodaemun Prison, Dudva, CC0 https://commons.wikimedia.org/wiki/File:Inside_View_ofThe_Old_Seodaemun_Prison,_April_2023.jpg
+calabozo: Songaksan Japanese Costral Bunker at WWII, Jjw, CC BY-SA 4.0 https://commons.wikimedia.org/wiki/File:Songaksan_Japanese_Costral_Bunker_at_WWII.jpg
+calabozo-v: Inside View of The Old Seodaemun Prison, Dudva, CC0 https://commons.wikimedia.org/wiki/File:Inside_View_ofThe_Old_Seodaemun_Prison,_April_2023.jpg
 hospital: Empty Beds in Ward of Hospital, City of Minneapolis Archives, CC BY 2.0 https://commons.wikimedia.org/wiki/File:Empty_Beds_in_Ward_of_Hospital,_Minneapolis_Health_Department.jpg
 coro: Ganghwa Anglican Church 003, Jjw, CC BY-SA 3.0 https://commons.wikimedia.org/wiki/File:Ganghwa_Anglican_Church_003.JPG
 lirios: Royal Silla burial mounds 2006b, rinux, CC BY-SA 2.0 https://commons.wikimedia.org/wiki/File:Royal_Silla_burial_mounds_2006b.jpg
